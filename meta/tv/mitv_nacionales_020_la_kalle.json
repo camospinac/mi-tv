@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_nacionales_020_la_kalle",
+    "type": "tv",
+    "name": "La Kalle",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_020_la_kalle.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_020_la_kalle.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_020_la_kalle.png",
+    "description": "La Kalle • Señal en vivo (Nacionales)",
+    "genres": [
+      "Nacionales"
+    ]
+  }
+}

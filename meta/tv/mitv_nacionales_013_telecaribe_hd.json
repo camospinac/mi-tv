@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_nacionales_013_telecaribe_hd",
+    "type": "tv",
+    "name": "Telecaribe HD",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_013_telecaribe_hd.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_013_telecaribe_hd.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_013_telecaribe_hd.png",
+    "description": "Telecaribe HD • Señal en vivo (Nacionales)",
+    "genres": [
+      "Nacionales"
+    ]
+  }
+}

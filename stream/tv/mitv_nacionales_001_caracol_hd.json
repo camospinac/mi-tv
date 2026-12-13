@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "En Vivo HD",
+      "title": "Caracol HD (En vivo)",
+      "url": "http://181.78.21.171:8000/play/a07x/index.m3u8"
+    }
+  ]
+}

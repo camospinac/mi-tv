@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_nacionales_016_telecafe",
+    "type": "tv",
+    "name": "Telecafé",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_016_telecafe.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_016_telecafe.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_016_telecafe.png",
+    "description": "Telecafé • Señal en vivo (Nacionales)",
+    "genres": [
+      "Nacionales"
+    ]
+  }
+}

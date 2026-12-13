@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "En Vivo HD",
+      "title": "Teleislas (En vivo)",
+      "url": "https://5ab772334c39c.streamlock.net/live-teleislas/teleislas/playlist.m3u8"
+    }
+  ]
+}

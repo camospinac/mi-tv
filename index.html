@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Mi TV - Addon Nuvio / Stremio</title>
+  <style>
+    body { font-family: system-ui, sans-serif; background: #12151c; color: #f1f5f9; display: grid; place-items: center; min-height: 100vh; margin: 0; }
+    .card { background: #1c212e; padding: 28px 32px; border-radius: 16px; max-width: 560px; box-shadow: 0 12px 30px rgba(0,0,0,.4); }
+    code { display: block; background: #0f131a; padding: 12px; border-radius: 8px; word-break: break-all; margin: 14px 0; color: #93c5fd; }
+    button { background: #2563eb; color: #fff; border: 0; padding: 10px 18px; border-radius: 8px; cursor: pointer; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>Mi TV</h2>
+    <p>Copia esta URL y pégala en <b>Nuvio → Settings → Addons → Add Addon</b>:</p>
+    <code id="u">https://camospinac.github.io/mi-tv/manifest.json</code>
+    <button onclick="navigator.clipboard.writeText(document.getElementById('u').textContent); this.textContent='¡Copiado!';">Copiar manifest.json</button>
+    <p style="opacity:.7;font-size:13px;margin-top:16px;">Catálogos incluidos: Nacionales (23 canales)</p>
+  </div>
+</body>
+</html>

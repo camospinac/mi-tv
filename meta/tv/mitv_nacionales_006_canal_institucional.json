@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_nacionales_006_canal_institucional",
+    "type": "tv",
+    "name": "Canal Institucional",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_006_canal_institucional.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_006_canal_institucional.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_006_canal_institucional.png",
+    "description": "Canal Institucional • Señal en vivo (Nacionales)",
+    "genres": [
+      "Nacionales"
+    ]
+  }
+}

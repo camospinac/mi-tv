@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "En Vivo HD",
+      "title": "Caracol 2 HD (En vivo)",
+      "url": "http://152.231.29.139:8000/play/a0jz/index.m3u8"
+    }
+  ]
+}

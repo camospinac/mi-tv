@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "En Vivo HD",
+      "title": "MasMusica FM (En vivo)",
+      "url": "https://movil.ejeserver.com/live/masmusica.m3u8"
+    }
+  ]
+}

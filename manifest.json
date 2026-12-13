@@ -1,0 +1,25 @@
+{
+  "id": "com.camospinac.mitv",
+  "version": "1.0.0",
+  "name": "Mi TV",
+  "description": "Canales en vivo organizados por sección (sin rate limits)",
+  "logo": "https://camospinac.github.io/mi-tv/logo.png",
+  "resources": [
+    "catalog",
+    "meta",
+    "stream"
+  ],
+  "types": [
+    "tv"
+  ],
+  "idPrefixes": [
+    "mitv_"
+  ],
+  "catalogs": [
+    {
+      "type": "tv",
+      "id": "nacionales",
+      "name": "Nacionales"
+    }
+  ]
+}

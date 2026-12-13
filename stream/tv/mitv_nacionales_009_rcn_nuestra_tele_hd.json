@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "En Vivo HD",
+      "title": "RCN Nuestra Tele HD (En vivo)",
+      "url": "https://stream1.bitred.cl/nuestra-tele/index.m3u8"
+    }
+  ]
+}

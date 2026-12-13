@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "En Vivo HD",
+      "title": "RCN Más HD (En vivo)",
+      "url": "https://rcntv-rcnmas-1-us.plex.wurl.tv/playlist.m3u8"
+    }
+  ]
+}

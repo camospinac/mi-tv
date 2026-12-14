@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_nacionales_006_senal_colombia",
+    "type": "tv",
+    "name": "Señal Colombia",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_006_senal_colombia.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_006_senal_colombia.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_006_senal_colombia.png",
+    "description": "Señal Colombia • Señal en vivo (Nacionales)",
+    "genres": [
+      "Nacionales"
+    ]
+  }
+}

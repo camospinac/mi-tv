@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_cine_031_distrito_comedia_hd",
+    "type": "tv",
+    "name": "Distrito Comedia HD",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_031_distrito_comedia_hd.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_031_distrito_comedia_hd.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_031_distrito_comedia_hd.png",
+    "description": "Distrito Comedia HD • Señal en vivo (Cine y TV)",
+    "genres": [
+      "Cine y TV"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_cine_011_tnt_hd",
+    "type": "tv",
+    "name": "TNT HD",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_011_tnt_hd.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_011_tnt_hd.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_011_tnt_hd.png",
+    "description": "TNT HD • Señal en vivo (Cine y TV)",
+    "genres": [
+      "Cine y TV"
+    ]
+  }
+}

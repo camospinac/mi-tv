@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_cine_026_studio_universal_hd",
+    "type": "tv",
+    "name": "Studio Universal HD",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_026_studio_universal_hd.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_026_studio_universal_hd.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_026_studio_universal_hd.png",
+    "description": "Studio Universal HD • Señal en vivo (Cine y TV)",
+    "genres": [
+      "Cine y TV"
+    ]
+  }
+}

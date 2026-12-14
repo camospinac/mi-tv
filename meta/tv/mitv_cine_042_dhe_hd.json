@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_cine_042_dhe_hd",
+    "type": "tv",
+    "name": "DHE HD",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_042_dhe_hd.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_042_dhe_hd.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_042_dhe_hd.png",
+    "description": "DHE HD • Señal en vivo (Cine y TV)",
+    "genres": [
+      "Cine y TV"
+    ]
+  }
+}

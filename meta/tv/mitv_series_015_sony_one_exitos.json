@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_series_015_sony_one_exitos",
+    "type": "tv",
+    "name": "Sony One Éxitos",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_series_015_sony_one_exitos.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_series_015_sony_one_exitos.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_series_015_sony_one_exitos.png",
+    "description": "Sony One Éxitos • Señal en vivo (Series 24/7)",
+    "genres": [
+      "Series 24/7"
+    ]
+  }
+}

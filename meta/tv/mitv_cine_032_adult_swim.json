@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_cine_032_adult_swim",
+    "type": "tv",
+    "name": "Adult Swim",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_032_adult_swim.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_032_adult_swim.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_032_adult_swim.png",
+    "description": "Adult Swim • Señal en vivo (Cine y TV)",
+    "genres": [
+      "Cine y TV"
+    ]
+  }
+}

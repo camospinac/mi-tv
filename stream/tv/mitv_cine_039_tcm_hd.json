@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "Opción 1 • Principal",
+      "title": "TCM HD — Señal 1",
+      "url": "http://45.167.1.136:8000/play/a02s"
+    },
+    {
+      "name": "Opción 2 • Respaldo",
+      "title": "TCM HD — Señal 2",
+      "url": "http://186.148.182.83:8000/play/a09e/index.m3u8"
+    }
+  ]
+}

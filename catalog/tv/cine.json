@@ -1,0 +1,576 @@
+{
+  "metas": [
+    {
+      "id": "mitv_cine_001_hbo_hd",
+      "type": "tv",
+      "name": "HBO HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_001_hbo_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_001_hbo_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_001_hbo_hd.png",
+      "description": "HBO HD • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_002_hbo_2_hd",
+      "type": "tv",
+      "name": "HBO 2 HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_002_hbo_2_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_002_hbo_2_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_002_hbo_2_hd.png",
+      "description": "HBO 2 HD • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_003_hbo_plus_hd",
+      "type": "tv",
+      "name": "HBO Plus HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_003_hbo_plus_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_003_hbo_plus_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_003_hbo_plus_hd.png",
+      "description": "HBO Plus HD • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_004_hbo_family_hd",
+      "type": "tv",
+      "name": "HBO Family HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_004_hbo_family_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_004_hbo_family_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_004_hbo_family_hd.png",
+      "description": "HBO Family HD • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_005_hbo_pop_hd",
+      "type": "tv",
+      "name": "HBO Pop HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_005_hbo_pop_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_005_hbo_pop_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_005_hbo_pop_hd.png",
+      "description": "HBO Pop HD • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_006_hbo_xtreme_hd",
+      "type": "tv",
+      "name": "HBO Xtreme HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_006_hbo_xtreme_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_006_hbo_xtreme_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_006_hbo_xtreme_hd.png",
+      "description": "HBO Xtreme HD • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_007_hbo_mundi",
+      "type": "tv",
+      "name": "HBO Mundi",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_007_hbo_mundi.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_007_hbo_mundi.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_007_hbo_mundi.png",
+      "description": "HBO Mundi • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_008_hbo_signature",
+      "type": "tv",
+      "name": "HBO Signature",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_008_hbo_signature.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_008_hbo_signature.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_008_hbo_signature.png",
+      "description": "HBO Signature • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_009_warner_channel_hd",
+      "type": "tv",
+      "name": "Warner Channel HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_009_warner_channel_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_009_warner_channel_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_009_warner_channel_hd.png",
+      "description": "Warner Channel HD • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_010_star_channel_hd",
+      "type": "tv",
+      "name": "STAR Channel HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_010_star_channel_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_010_star_channel_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_010_star_channel_hd.png",
+      "description": "STAR Channel HD • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_011_tnt_hd",
+      "type": "tv",
+      "name": "TNT HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_011_tnt_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_011_tnt_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_011_tnt_hd.png",
+      "description": "TNT HD • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_012_tnt_series_hd",
+      "type": "tv",
+      "name": "TNT Series HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_012_tnt_series_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_012_tnt_series_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_012_tnt_series_hd.png",
+      "description": "TNT Series HD • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_013_space_hd",
+      "type": "tv",
+      "name": "Space HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_013_space_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_013_space_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_013_space_hd.png",
+      "description": "Space HD • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_014_cinecanal_hd",
+      "type": "tv",
+      "name": "Cinecanal HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_014_cinecanal_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_014_cinecanal_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_014_cinecanal_hd.png",
+      "description": "Cinecanal HD • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_015_cinemax",
+      "type": "tv",
+      "name": "Cinemax",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_015_cinemax.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_015_cinemax.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_015_cinemax.png",
+      "description": "Cinemax • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_016_fx_hd",
+      "type": "tv",
+      "name": "FX HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_016_fx_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_016_fx_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_016_fx_hd.png",
+      "description": "FX HD • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_017_axn_hd",
+      "type": "tv",
+      "name": "AXN HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_017_axn_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_017_axn_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_017_axn_hd.png",
+      "description": "AXN HD • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_018_sony_channel_hd",
+      "type": "tv",
+      "name": "Sony Channel HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_018_sony_channel_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_018_sony_channel_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_018_sony_channel_hd.png",
+      "description": "Sony Channel HD • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_019_sony_movies_hd",
+      "type": "tv",
+      "name": "Sony Movies HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_019_sony_movies_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_019_sony_movies_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_019_sony_movies_hd.png",
+      "description": "Sony Movies HD • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_020_cine_sony_hd",
+      "type": "tv",
+      "name": "Cine Sony HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_020_cine_sony_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_020_cine_sony_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_020_cine_sony_hd.png",
+      "description": "Cine Sony HD • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_021_universal_tv",
+      "type": "tv",
+      "name": "Universal TV",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_021_universal_tv.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_021_universal_tv.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_021_universal_tv.png",
+      "description": "Universal TV • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_022_universal_premiere_hd",
+      "type": "tv",
+      "name": "Universal Premiere HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_022_universal_premiere_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_022_universal_premiere_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_022_universal_premiere_hd.png",
+      "description": "Universal Premiere HD • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_023_universal_cinema_hd",
+      "type": "tv",
+      "name": "Universal Cinema HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_023_universal_cinema_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_023_universal_cinema_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_023_universal_cinema_hd.png",
+      "description": "Universal Cinema HD • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_024_universal_comedy_hd",
+      "type": "tv",
+      "name": "Universal Comedy HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_024_universal_comedy_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_024_universal_comedy_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_024_universal_comedy_hd.png",
+      "description": "Universal Comedy HD • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_025_universal_crime_hd",
+      "type": "tv",
+      "name": "Universal Crime HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_025_universal_crime_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_025_universal_crime_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_025_universal_crime_hd.png",
+      "description": "Universal Crime HD • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_026_studio_universal_hd",
+      "type": "tv",
+      "name": "Studio Universal HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_026_studio_universal_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_026_studio_universal_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_026_studio_universal_hd.png",
+      "description": "Studio Universal HD • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_027_amc_hd",
+      "type": "tv",
+      "name": "AMC HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_027_amc_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_027_amc_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_027_amc_hd.png",
+      "description": "AMC HD • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_028_amc_series",
+      "type": "tv",
+      "name": "AMC Series",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_028_amc_series.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_028_amc_series.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_028_amc_series.png",
+      "description": "AMC Series • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_029_usa_network_hd",
+      "type": "tv",
+      "name": "USA Network HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_029_usa_network_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_029_usa_network_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_029_usa_network_hd.png",
+      "description": "USA Network HD • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_030_comedy_central_hd",
+      "type": "tv",
+      "name": "Comedy Central HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_030_comedy_central_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_030_comedy_central_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_030_comedy_central_hd.png",
+      "description": "Comedy Central HD • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_031_distrito_comedia_hd",
+      "type": "tv",
+      "name": "Distrito Comedia HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_031_distrito_comedia_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_031_distrito_comedia_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_031_distrito_comedia_hd.png",
+      "description": "Distrito Comedia HD • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_032_adult_swim",
+      "type": "tv",
+      "name": "Adult Swim",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_032_adult_swim.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_032_adult_swim.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_032_adult_swim.png",
+      "description": "Adult Swim • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_033_golden",
+      "type": "tv",
+      "name": "Golden",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_033_golden.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_033_golden.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_033_golden.png",
+      "description": "Golden • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_034_golden_edge_hd",
+      "type": "tv",
+      "name": "Golden Edge HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_034_golden_edge_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_034_golden_edge_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_034_golden_edge_hd.png",
+      "description": "Golden Edge HD • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_035_golden_premiere",
+      "type": "tv",
+      "name": "Golden Premiere",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_035_golden_premiere.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_035_golden_premiere.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_035_golden_premiere.png",
+      "description": "Golden Premiere • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_036_golden_premiere_2",
+      "type": "tv",
+      "name": "Golden Premiere 2",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_036_golden_premiere_2.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_036_golden_premiere_2.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_036_golden_premiere_2.png",
+      "description": "Golden Premiere 2 • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_037_multipremier_hd",
+      "type": "tv",
+      "name": "Multipremier HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_037_multipremier_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_037_multipremier_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_037_multipremier_hd.png",
+      "description": "Multipremier HD • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_038_de_pelicula_hd",
+      "type": "tv",
+      "name": "De Película HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_038_de_pelicula_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_038_de_pelicula_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_038_de_pelicula_hd.png",
+      "description": "De Película HD • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_039_tcm_hd",
+      "type": "tv",
+      "name": "TCM HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_039_tcm_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_039_tcm_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_039_tcm_hd.png",
+      "description": "TCM HD • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_040_cine_latino",
+      "type": "tv",
+      "name": "Cine Latino",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_040_cine_latino.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_040_cine_latino.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_040_cine_latino.png",
+      "description": "Cine Latino • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_041_claro_cinema",
+      "type": "tv",
+      "name": "Claro Cinema",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_041_claro_cinema.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_041_claro_cinema.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_041_claro_cinema.png",
+      "description": "Claro Cinema • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_042_dhe_hd",
+      "type": "tv",
+      "name": "DHE HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_042_dhe_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_042_dhe_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_042_dhe_hd.png",
+      "description": "DHE HD • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_043_a3cine_hd",
+      "type": "tv",
+      "name": "A3Cine HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_043_a3cine_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_043_a3cine_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_043_a3cine_hd.png",
+      "description": "A3Cine HD • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    },
+    {
+      "id": "mitv_cine_044_atres_series_hd",
+      "type": "tv",
+      "name": "ATRES Series HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_044_atres_series_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_044_atres_series_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_044_atres_series_hd.png",
+      "description": "ATRES Series HD • Señal en vivo (Cine y TV)",
+      "genres": [
+        "Cine y TV"
+      ]
+    }
+  ]
+}

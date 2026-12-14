@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_nacionales_015_telepacifico_hd",
+    "type": "tv",
+    "name": "Telepacífico HD",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_015_telepacifico_hd.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_015_telepacifico_hd.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_015_telepacifico_hd.png",
+    "description": "Telepacífico HD • Señal en vivo (Nacionales)",
+    "genres": [
+      "Nacionales"
+    ]
+  }
+}

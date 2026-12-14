@@ -1,0 +1,394 @@
+{
+  "metas": [
+    {
+      "id": "mitv_series_001_los_simpson",
+      "type": "tv",
+      "name": "Los Simpson",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_series_001_los_simpson.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_series_001_los_simpson.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_series_001_los_simpson.png",
+      "description": "Los Simpson • Señal en vivo (Series 24/7)",
+      "genres": [
+        "Series 24/7"
+      ]
+    },
+    {
+      "id": "mitv_series_002_el_chavo",
+      "type": "tv",
+      "name": "El Chavo",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_series_002_el_chavo.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_series_002_el_chavo.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_series_002_el_chavo.png",
+      "description": "El Chavo • Señal en vivo (Series 24/7)",
+      "genres": [
+        "Series 24/7"
+      ]
+    },
+    {
+      "id": "mitv_series_003_chespirito",
+      "type": "tv",
+      "name": "Chespirito",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_series_003_chespirito.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_series_003_chespirito.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_series_003_chespirito.png",
+      "description": "Chespirito • Señal en vivo (Series 24/7)",
+      "genres": [
+        "Series 24/7"
+      ]
+    },
+    {
+      "id": "mitv_series_004_dragon_ball_z",
+      "type": "tv",
+      "name": "Dragon Ball / Z",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_series_004_dragon_ball_z.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_series_004_dragon_ball_z.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_series_004_dragon_ball_z.png",
+      "description": "Dragon Ball / Z • Señal en vivo (Series 24/7)",
+      "genres": [
+        "Series 24/7"
+      ]
+    },
+    {
+      "id": "mitv_series_005_dragon_ball_super",
+      "type": "tv",
+      "name": "Dragon Ball Super",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_series_005_dragon_ball_super.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_series_005_dragon_ball_super.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_series_005_dragon_ball_super.png",
+      "description": "Dragon Ball Super • Señal en vivo (Series 24/7)",
+      "genres": [
+        "Series 24/7"
+      ]
+    },
+    {
+      "id": "mitv_series_006_dragon_ball_peliculas",
+      "type": "tv",
+      "name": "Dragon Ball Películas",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_series_006_dragon_ball_peliculas.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_series_006_dragon_ball_peliculas.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_series_006_dragon_ball_peliculas.png",
+      "description": "Dragon Ball Películas • Señal en vivo (Series 24/7)",
+      "genres": [
+        "Series 24/7"
+      ]
+    },
+    {
+      "id": "mitv_series_007_naruto_peliculas",
+      "type": "tv",
+      "name": "Naruto Películas",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_series_007_naruto_peliculas.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_series_007_naruto_peliculas.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_series_007_naruto_peliculas.png",
+      "description": "Naruto Películas • Señal en vivo (Series 24/7)",
+      "genres": [
+        "Series 24/7"
+      ]
+    },
+    {
+      "id": "mitv_series_008_rebelde",
+      "type": "tv",
+      "name": "Rebelde",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_series_008_rebelde.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_series_008_rebelde.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_series_008_rebelde.png",
+      "description": "Rebelde • Señal en vivo (Series 24/7)",
+      "genres": [
+        "Series 24/7"
+      ]
+    },
+    {
+      "id": "mitv_series_009_mcu_tv_marvel",
+      "type": "tv",
+      "name": "MCU TV (Marvel)",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_series_009_mcu_tv_marvel.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_series_009_mcu_tv_marvel.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_series_009_mcu_tv_marvel.png",
+      "description": "MCU TV (Marvel) • Señal en vivo (Series 24/7)",
+      "genres": [
+        "Series 24/7"
+      ]
+    },
+    {
+      "id": "mitv_series_010_the_blacklist_sony_one",
+      "type": "tv",
+      "name": "The Blacklist (Sony One)",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_series_010_the_blacklist_sony_one.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_series_010_the_blacklist_sony_one.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_series_010_the_blacklist_sony_one.png",
+      "description": "The Blacklist (Sony One) • Señal en vivo (Series 24/7)",
+      "genres": [
+        "Series 24/7"
+      ]
+    },
+    {
+      "id": "mitv_series_011_series_comedia_sony_one",
+      "type": "tv",
+      "name": "Series Comedia (Sony One)",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_series_011_series_comedia_sony_one.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_series_011_series_comedia_sony_one.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_series_011_series_comedia_sony_one.png",
+      "description": "Series Comedia (Sony One) • Señal en vivo (Series 24/7)",
+      "genres": [
+        "Series 24/7"
+      ]
+    },
+    {
+      "id": "mitv_series_012_hits_accion_sony_one",
+      "type": "tv",
+      "name": "Hits Acción (Sony One)",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_series_012_hits_accion_sony_one.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_series_012_hits_accion_sony_one.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_series_012_hits_accion_sony_one.png",
+      "description": "Hits Acción (Sony One) • Señal en vivo (Series 24/7)",
+      "genres": [
+        "Series 24/7"
+      ]
+    },
+    {
+      "id": "mitv_series_013_hits_comedia_sony_one",
+      "type": "tv",
+      "name": "Hits Comedia (Sony One)",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_series_013_hits_comedia_sony_one.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_series_013_hits_comedia_sony_one.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_series_013_hits_comedia_sony_one.png",
+      "description": "Hits Comedia (Sony One) • Señal en vivo (Series 24/7)",
+      "genres": [
+        "Series 24/7"
+      ]
+    },
+    {
+      "id": "mitv_series_014_sony_one_cinema",
+      "type": "tv",
+      "name": "Sony One Cinema",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_series_014_sony_one_cinema.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_series_014_sony_one_cinema.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_series_014_sony_one_cinema.png",
+      "description": "Sony One Cinema • Señal en vivo (Series 24/7)",
+      "genres": [
+        "Series 24/7"
+      ]
+    },
+    {
+      "id": "mitv_series_015_sony_one_exitos",
+      "type": "tv",
+      "name": "Sony One Éxitos",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_series_015_sony_one_exitos.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_series_015_sony_one_exitos.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_series_015_sony_one_exitos.png",
+      "description": "Sony One Éxitos • Señal en vivo (Series 24/7)",
+      "genres": [
+        "Series 24/7"
+      ]
+    },
+    {
+      "id": "mitv_series_016_filmrise_series",
+      "type": "tv",
+      "name": "FilmRise Series",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_series_016_filmrise_series.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_series_016_filmrise_series.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_series_016_filmrise_series.png",
+      "description": "FilmRise Series • Señal en vivo (Series 24/7)",
+      "genres": [
+        "Series 24/7"
+      ]
+    },
+    {
+      "id": "mitv_series_017_filmrise_crimenes",
+      "type": "tv",
+      "name": "FilmRise Crímenes",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_series_017_filmrise_crimenes.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_series_017_filmrise_crimenes.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_series_017_filmrise_crimenes.png",
+      "description": "FilmRise Crímenes • Señal en vivo (Series 24/7)",
+      "genres": [
+        "Series 24/7"
+      ]
+    },
+    {
+      "id": "mitv_series_018_cheaters_en_espanol",
+      "type": "tv",
+      "name": "Cheaters en Español",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_series_018_cheaters_en_espanol.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_series_018_cheaters_en_espanol.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_series_018_cheaters_en_espanol.png",
+      "description": "Cheaters en Español • Señal en vivo (Series 24/7)",
+      "genres": [
+        "Series 24/7"
+      ]
+    },
+    {
+      "id": "mitv_series_019_panico_tv",
+      "type": "tv",
+      "name": "Pánico TV",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_series_019_panico_tv.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_series_019_panico_tv.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_series_019_panico_tv.png",
+      "description": "Pánico TV • Señal en vivo (Series 24/7)",
+      "genres": [
+        "Series 24/7"
+      ]
+    },
+    {
+      "id": "mitv_series_020_terror_tv",
+      "type": "tv",
+      "name": "Terror TV",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_series_020_terror_tv.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_series_020_terror_tv.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_series_020_terror_tv.png",
+      "description": "Terror TV • Señal en vivo (Series 24/7)",
+      "genres": [
+        "Series 24/7"
+      ]
+    },
+    {
+      "id": "mitv_series_021_cine_de_terror",
+      "type": "tv",
+      "name": "Cine de Terror",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_series_021_cine_de_terror.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_series_021_cine_de_terror.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_series_021_cine_de_terror.png",
+      "description": "Cine de Terror • Señal en vivo (Series 24/7)",
+      "genres": [
+        "Series 24/7"
+      ]
+    },
+    {
+      "id": "mitv_series_022_cine_western",
+      "type": "tv",
+      "name": "Cine Western",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_series_022_cine_western.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_series_022_cine_western.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_series_022_cine_western.png",
+      "description": "Cine Western • Señal en vivo (Series 24/7)",
+      "genres": [
+        "Series 24/7"
+      ]
+    },
+    {
+      "id": "mitv_series_023_cine_friki",
+      "type": "tv",
+      "name": "Cine Friki",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_series_023_cine_friki.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_series_023_cine_friki.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_series_023_cine_friki.png",
+      "description": "Cine Friki • Señal en vivo (Series 24/7)",
+      "genres": [
+        "Series 24/7"
+      ]
+    },
+    {
+      "id": "mitv_series_024_rcn_novelas",
+      "type": "tv",
+      "name": "RCN Novelas",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_series_024_rcn_novelas.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_series_024_rcn_novelas.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_series_024_rcn_novelas.png",
+      "description": "RCN Novelas • Señal en vivo (Series 24/7)",
+      "genres": [
+        "Series 24/7"
+      ]
+    },
+    {
+      "id": "mitv_series_025_tnt_novelas",
+      "type": "tv",
+      "name": "TNT Novelas",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_series_025_tnt_novelas.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_series_025_tnt_novelas.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_series_025_tnt_novelas.png",
+      "description": "TNT Novelas • Señal en vivo (Series 24/7)",
+      "genres": [
+        "Series 24/7"
+      ]
+    },
+    {
+      "id": "mitv_series_026_tlnovelas",
+      "type": "tv",
+      "name": "tlnovelas",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_series_026_tlnovelas.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_series_026_tlnovelas.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_series_026_tlnovelas.png",
+      "description": "tlnovelas • Señal en vivo (Series 24/7)",
+      "genres": [
+        "Series 24/7"
+      ]
+    },
+    {
+      "id": "mitv_series_027_todo_novelas",
+      "type": "tv",
+      "name": "Todo Novelas",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_series_027_todo_novelas.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_series_027_todo_novelas.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_series_027_todo_novelas.png",
+      "description": "Todo Novelas • Señal en vivo (Series 24/7)",
+      "genres": [
+        "Series 24/7"
+      ]
+    },
+    {
+      "id": "mitv_series_028_sony_one_novelas",
+      "type": "tv",
+      "name": "Sony One Novelas",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_series_028_sony_one_novelas.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_series_028_sony_one_novelas.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_series_028_sony_one_novelas.png",
+      "description": "Sony One Novelas • Señal en vivo (Series 24/7)",
+      "genres": [
+        "Series 24/7"
+      ]
+    },
+    {
+      "id": "mitv_series_029_failarmy",
+      "type": "tv",
+      "name": "FailArmy",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_series_029_failarmy.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_series_029_failarmy.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_series_029_failarmy.png",
+      "description": "FailArmy • Señal en vivo (Series 24/7)",
+      "genres": [
+        "Series 24/7"
+      ]
+    },
+    {
+      "id": "mitv_series_030_people_are_awesome",
+      "type": "tv",
+      "name": "People Are Awesome",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_series_030_people_are_awesome.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_series_030_people_are_awesome.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_series_030_people_are_awesome.png",
+      "description": "People Are Awesome • Señal en vivo (Series 24/7)",
+      "genres": [
+        "Series 24/7"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "En Vivo HD",
+      "title": "Terror TV (En vivo)",
+      "url": "https://183.giatvcdn.com/giatvplayout7/giatv-212244/playlist.m3u8"
+    }
+  ]
+}

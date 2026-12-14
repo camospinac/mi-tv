@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_cine_019_sony_movies_hd",
+    "type": "tv",
+    "name": "Sony Movies HD",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_019_sony_movies_hd.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_019_sony_movies_hd.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_019_sony_movies_hd.png",
+    "description": "Sony Movies HD • Señal en vivo (Cine y TV)",
+    "genres": [
+      "Cine y TV"
+    ]
+  }
+}

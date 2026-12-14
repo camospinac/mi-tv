@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_cine_023_universal_cinema_hd",
+    "type": "tv",
+    "name": "Universal Cinema HD",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_023_universal_cinema_hd.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_023_universal_cinema_hd.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_023_universal_cinema_hd.png",
+    "description": "Universal Cinema HD • Señal en vivo (Cine y TV)",
+    "genres": [
+      "Cine y TV"
+    ]
+  }
+}

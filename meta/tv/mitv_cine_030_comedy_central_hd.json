@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_cine_030_comedy_central_hd",
+    "type": "tv",
+    "name": "Comedy Central HD",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_030_comedy_central_hd.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_030_comedy_central_hd.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_030_comedy_central_hd.png",
+    "description": "Comedy Central HD • Señal en vivo (Cine y TV)",
+    "genres": [
+      "Cine y TV"
+    ]
+  }
+}

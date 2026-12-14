@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_nacionales_004_caracol_2_hd",
+    "type": "tv",
+    "name": "Caracol 2 HD",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_004_caracol_2_hd.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_004_caracol_2_hd.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_004_caracol_2_hd.png",
+    "description": "Caracol 2 HD • Señal en vivo (Nacionales)",
+    "genres": [
+      "Nacionales"
+    ]
+  }
+}

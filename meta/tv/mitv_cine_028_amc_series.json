@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_cine_028_amc_series",
+    "type": "tv",
+    "name": "AMC Series",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_028_amc_series.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_028_amc_series.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_028_amc_series.png",
+    "description": "AMC Series • Señal en vivo (Cine y TV)",
+    "genres": [
+      "Cine y TV"
+    ]
+  }
+}

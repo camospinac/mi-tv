@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_cine_034_golden_edge_hd",
+    "type": "tv",
+    "name": "Golden Edge HD",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_034_golden_edge_hd.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_034_golden_edge_hd.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_034_golden_edge_hd.png",
+    "description": "Golden Edge HD • Señal en vivo (Cine y TV)",
+    "genres": [
+      "Cine y TV"
+    ]
+  }
+}

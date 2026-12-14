@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_series_007_naruto_peliculas",
+    "type": "tv",
+    "name": "Naruto Películas",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_series_007_naruto_peliculas.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_series_007_naruto_peliculas.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_series_007_naruto_peliculas.png",
+    "description": "Naruto Películas • Señal en vivo (Series 24/7)",
+    "genres": [
+      "Series 24/7"
+    ]
+  }
+}

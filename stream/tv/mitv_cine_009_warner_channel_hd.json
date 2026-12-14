@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "Opción 1 • Principal",
+      "title": "Warner Channel HD — Señal 1",
+      "url": "http://181.78.4.253:11003/play/a0cq/index.m3u8"
+    },
+    {
+      "name": "Opción 2 • Respaldo",
+      "title": "Warner Channel HD — Señal 2",
+      "url": "http://201.240.104.137:8000/play/wch/index.m3u8"
+    },
+    {
+      "name": "Opción 3 • Respaldo",
+      "title": "Warner Channel HD — Señal 3",
+      "url": "http://45.5.116.228:8000/play/a07j/index.m3u8"
+    }
+  ]
+}

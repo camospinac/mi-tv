@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_nacionales_022_parranda_vallenata",
+    "type": "tv",
+    "name": "Parranda Vallenata",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_022_parranda_vallenata.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_022_parranda_vallenata.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_022_parranda_vallenata.png",
+    "description": "Parranda Vallenata • Señal en vivo (Nacionales)",
+    "genres": [
+      "Nacionales"
+    ]
+  }
+}

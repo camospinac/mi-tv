@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_nacionales_003_citytv",
+    "type": "tv",
+    "name": "CityTV",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_003_citytv.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_003_citytv.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_003_citytv.png",
+    "description": "CityTV • Señal en vivo (Nacionales)",
+    "genres": [
+      "Nacionales"
+    ]
+  }
+}

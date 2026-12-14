@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_nacionales_023_supermusica_tv",
+    "type": "tv",
+    "name": "SuperMúsica TV",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_023_supermusica_tv.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_023_supermusica_tv.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_023_supermusica_tv.png",
+    "description": "SuperMúsica TV • Señal en vivo (Nacionales)",
+    "genres": [
+      "Nacionales"
+    ]
+  }
+}

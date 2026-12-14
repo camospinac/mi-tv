@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_cine_005_hbo_pop_hd",
+    "type": "tv",
+    "name": "HBO Pop HD",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_005_hbo_pop_hd.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_005_hbo_pop_hd.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_005_hbo_pop_hd.png",
+    "description": "HBO Pop HD • Señal en vivo (Cine y TV)",
+    "genres": [
+      "Cine y TV"
+    ]
+  }
+}

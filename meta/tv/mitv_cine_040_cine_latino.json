@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_cine_040_cine_latino",
+    "type": "tv",
+    "name": "Cine Latino",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_040_cine_latino.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_040_cine_latino.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_040_cine_latino.png",
+    "description": "Cine Latino • Señal en vivo (Cine y TV)",
+    "genres": [
+      "Cine y TV"
+    ]
+  }
+}

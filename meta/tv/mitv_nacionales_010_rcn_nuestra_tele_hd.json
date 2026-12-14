@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_nacionales_010_rcn_nuestra_tele_hd",
+    "type": "tv",
+    "name": "RCN Nuestra Tele HD",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_010_rcn_nuestra_tele_hd.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_010_rcn_nuestra_tele_hd.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_010_rcn_nuestra_tele_hd.png",
+    "description": "RCN Nuestra Tele HD • Señal en vivo (Nacionales)",
+    "genres": [
+      "Nacionales"
+    ]
+  }
+}

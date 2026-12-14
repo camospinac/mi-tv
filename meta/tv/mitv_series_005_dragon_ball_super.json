@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_series_005_dragon_ball_super",
+    "type": "tv",
+    "name": "Dragon Ball Super",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_series_005_dragon_ball_super.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_series_005_dragon_ball_super.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_series_005_dragon_ball_super.png",
+    "description": "Dragon Ball Super • Señal en vivo (Series 24/7)",
+    "genres": [
+      "Series 24/7"
+    ]
+  }
+}

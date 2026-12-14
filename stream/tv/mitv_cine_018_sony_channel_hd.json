@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "name": "Opción 1 • Principal",
+      "title": "Sony Channel HD — Señal 1",
+      "url": "http://181.224.255.210:8001/play/a0oc/index.m3u8?hls"
+    },
+    {
+      "name": "Opción 2 • Respaldo",
+      "title": "Sony Channel HD — Señal 2",
+      "url": "http://181.225.190.242:8000/play/a02u"
+    }
+  ]
+}

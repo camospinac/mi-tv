@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_cine_039_tcm_hd",
+    "type": "tv",
+    "name": "TCM HD",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_039_tcm_hd.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_039_tcm_hd.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_039_tcm_hd.png",
+    "description": "TCM HD • Señal en vivo (Cine y TV)",
+    "genres": [
+      "Cine y TV"
+    ]
+  }
+}

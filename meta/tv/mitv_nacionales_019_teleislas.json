@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_nacionales_019_teleislas",
+    "type": "tv",
+    "name": "Teleislas",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_019_teleislas.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_019_teleislas.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_019_teleislas.png",
+    "description": "Teleislas • Señal en vivo (Nacionales)",
+    "genres": [
+      "Nacionales"
+    ]
+  }
+}

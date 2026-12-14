@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_cine_025_universal_crime_hd",
+    "type": "tv",
+    "name": "Universal Crime HD",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_025_universal_crime_hd.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_025_universal_crime_hd.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_025_universal_crime_hd.png",
+    "description": "Universal Crime HD • Señal en vivo (Cine y TV)",
+    "genres": [
+      "Cine y TV"
+    ]
+  }
+}

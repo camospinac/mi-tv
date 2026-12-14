@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_nacionales_009_red_hd",
+    "type": "tv",
+    "name": "Red+ HD",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_009_red_hd.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_009_red_hd.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_009_red_hd.png",
+    "description": "Red+ HD • Señal en vivo (Nacionales)",
+    "genres": [
+      "Nacionales"
+    ]
+  }
+}

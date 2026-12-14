@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_cine_043_a3cine_hd",
+    "type": "tv",
+    "name": "A3Cine HD",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_043_a3cine_hd.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_043_a3cine_hd.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_043_a3cine_hd.png",
+    "description": "A3Cine HD • Señal en vivo (Cine y TV)",
+    "genres": [
+      "Cine y TV"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_cine_035_golden_premiere",
+    "type": "tv",
+    "name": "Golden Premiere",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_035_golden_premiere.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_035_golden_premiere.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_035_golden_premiere.png",
+    "description": "Golden Premiere • Señal en vivo (Cine y TV)",
+    "genres": [
+      "Cine y TV"
+    ]
+  }
+}

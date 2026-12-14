@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_cine_007_hbo_mundi",
+    "type": "tv",
+    "name": "HBO Mundi",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_007_hbo_mundi.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_007_hbo_mundi.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_007_hbo_mundi.png",
+    "description": "HBO Mundi • Señal en vivo (Cine y TV)",
+    "genres": [
+      "Cine y TV"
+    ]
+  }
+}

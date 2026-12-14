@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_cine_027_amc_hd",
+    "type": "tv",
+    "name": "AMC HD",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_027_amc_hd.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_027_amc_hd.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_027_amc_hd.png",
+    "description": "AMC HD • Señal en vivo (Cine y TV)",
+    "genres": [
+      "Cine y TV"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "Opción 1 • Principal",
+      "title": "TNT Novelas — Señal 1",
+      "url": "http://181.224.255.210:8001/play/a0lv/index.m3u8?hls"
+    },
+    {
+      "name": "Opción 2 • Respaldo",
+      "title": "TNT Novelas — Señal 2",
+      "url": "http://186.148.175.138:8000/playlist.m3u8"
+    },
+    {
+      "name": "Opción 3 • Respaldo",
+      "title": "TNT Novelas — Señal 3",
+      "url": "http://186.148.182.83:8000/play/a096/index.m3u8"
+    }
+  ]
+}

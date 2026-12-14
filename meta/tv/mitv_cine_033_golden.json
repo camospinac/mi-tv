@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_cine_033_golden",
+    "type": "tv",
+    "name": "Golden",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_033_golden.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_033_golden.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_033_golden.png",
+    "description": "Golden • Señal en vivo (Cine y TV)",
+    "genres": [
+      "Cine y TV"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_cine_008_hbo_signature",
+    "type": "tv",
+    "name": "HBO Signature",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_008_hbo_signature.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_008_hbo_signature.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_008_hbo_signature.png",
+    "description": "HBO Signature • Señal en vivo (Cine y TV)",
+    "genres": [
+      "Cine y TV"
+    ]
+  }
+}

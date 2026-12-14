@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_series_027_todo_novelas",
+    "type": "tv",
+    "name": "Todo Novelas",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_series_027_todo_novelas.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_series_027_todo_novelas.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_series_027_todo_novelas.png",
+    "description": "Todo Novelas • Señal en vivo (Series 24/7)",
+    "genres": [
+      "Series 24/7"
+    ]
+  }
+}

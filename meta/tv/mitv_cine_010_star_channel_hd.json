@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_cine_010_star_channel_hd",
+    "type": "tv",
+    "name": "STAR Channel HD",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_010_star_channel_hd.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_010_star_channel_hd.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_010_star_channel_hd.png",
+    "description": "STAR Channel HD • Señal en vivo (Cine y TV)",
+    "genres": [
+      "Cine y TV"
+    ]
+  }
+}

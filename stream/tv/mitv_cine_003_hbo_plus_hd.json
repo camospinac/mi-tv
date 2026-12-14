@@ -1,0 +1,19 @@
+{
+  "streams": [
+    {
+      "name": "Opción 1 • Principal",
+      "title": "HBO Plus HD — Señal 1",
+      "url": "http://45.5.117.188:8000/play/a011/index.m3u8"
+    },
+    {
+      "name": "Opción 2 • Respaldo",
+      "title": "HBO Plus HD — Señal 2",
+      "url": "http://200.59.191.177:8000/play/a00m/index.m3u8?hls"
+    },
+    {
+      "name": "Opción 3 • Respaldo",
+      "title": "HBO Plus HD — Señal 3",
+      "url": "http://186.33.1.71:8000/play/a0l4/index.m3u8"
+    }
+  ]
+}

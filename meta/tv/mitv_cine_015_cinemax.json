@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_cine_015_cinemax",
+    "type": "tv",
+    "name": "Cinemax",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_015_cinemax.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_015_cinemax.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_015_cinemax.png",
+    "description": "Cinemax • Señal en vivo (Cine y TV)",
+    "genres": [
+      "Cine y TV"
+    ]
+  }
+}

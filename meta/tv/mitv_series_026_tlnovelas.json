@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_series_026_tlnovelas",
+    "type": "tv",
+    "name": "tlnovelas",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_series_026_tlnovelas.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_series_026_tlnovelas.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_series_026_tlnovelas.png",
+    "description": "tlnovelas • Señal en vivo (Series 24/7)",
+    "genres": [
+      "Series 24/7"
+    ]
+  }
+}

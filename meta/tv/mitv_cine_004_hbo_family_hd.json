@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_cine_004_hbo_family_hd",
+    "type": "tv",
+    "name": "HBO Family HD",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_004_hbo_family_hd.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_004_hbo_family_hd.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_004_hbo_family_hd.png",
+    "description": "HBO Family HD • Señal en vivo (Cine y TV)",
+    "genres": [
+      "Cine y TV"
+    ]
+  }
+}

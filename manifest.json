@@ -1,6 +1,6 @@
 {
   "id": "com.camospinac.mitv",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "name": "Mi TV",
   "description": "Canales en vivo organizados por sección (sin rate limits)",
   "logo": "https://camospinac.github.io/mi-tv/logo.png",
@@ -25,6 +25,16 @@
       "type": "tv",
       "id": "winsports",
       "name": "Win Sports"
+    },
+    {
+      "type": "tv",
+      "id": "cine",
+      "name": "Cine y TV"
+    },
+    {
+      "type": "tv",
+      "id": "series",
+      "name": "Series 24/7"
     }
   ]
 }

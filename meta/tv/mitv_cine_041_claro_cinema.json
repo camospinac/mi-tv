@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_cine_041_claro_cinema",
+    "type": "tv",
+    "name": "Claro Cinema",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_cine_041_claro_cinema.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_cine_041_claro_cinema.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_cine_041_claro_cinema.png",
+    "description": "Claro Cinema • Señal en vivo (Cine y TV)",
+    "genres": [
+      "Cine y TV"
+    ]
+  }
+}

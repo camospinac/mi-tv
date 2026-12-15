@@ -9,6 +9,11 @@
       "name": "Opción 2 • Respaldo",
       "title": "Caracol HD — Señal 2",
       "url": "http://181.79.87.130:8000/play/a07t/index.m3u8"
+    },
+    {
+      "name": "Opción 3 • Respaldo 1080p",
+      "title": "Caracol TV 1080p — Señal 3",
+      "url": "http://38.211.118.56:50002/play/a0gq/index.m3u8"
     }
   ]
 }

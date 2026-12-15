@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_deportes_004_dsports_2",
+    "type": "tv",
+    "name": "DSports 2",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_deportes_004_dsports_2.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_deportes_004_dsports_2.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_deportes_004_dsports_2.png",
+    "description": "DSports 2 • Señal en vivo (Deportes)",
+    "genres": [
+      "Deportes"
+    ]
+  }
+}

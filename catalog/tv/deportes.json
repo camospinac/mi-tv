@@ -1,0 +1,95 @@
+{
+  "metas": [
+    {
+      "id": "mitv_deportes_001_win_sports_hd",
+      "type": "tv",
+      "name": "Win Sports HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_deportes_001_win_sports_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_deportes_001_win_sports_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_deportes_001_win_sports_hd.png",
+      "description": "Win Sports HD • Señal en vivo (Deportes)",
+      "genres": [
+        "Deportes"
+      ]
+    },
+    {
+      "id": "mitv_deportes_002_win_hd",
+      "type": "tv",
+      "name": "Win+ HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_deportes_002_win_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_deportes_002_win_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_deportes_002_win_hd.png",
+      "description": "Win+ HD • Señal en vivo (Deportes)",
+      "genres": [
+        "Deportes"
+      ]
+    },
+    {
+      "id": "mitv_deportes_003_dsports",
+      "type": "tv",
+      "name": "DSports",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_deportes_003_dsports.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_deportes_003_dsports.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_deportes_003_dsports.png",
+      "description": "DSports • Señal en vivo (Deportes)",
+      "genres": [
+        "Deportes"
+      ]
+    },
+    {
+      "id": "mitv_deportes_004_dsports_2",
+      "type": "tv",
+      "name": "DSports 2",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_deportes_004_dsports_2.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_deportes_004_dsports_2.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_deportes_004_dsports_2.png",
+      "description": "DSports 2 • Señal en vivo (Deportes)",
+      "genres": [
+        "Deportes"
+      ]
+    },
+    {
+      "id": "mitv_deportes_005_dsports",
+      "type": "tv",
+      "name": "DSports+",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_deportes_005_dsports.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_deportes_005_dsports.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_deportes_005_dsports.png",
+      "description": "DSports+ • Señal en vivo (Deportes)",
+      "genres": [
+        "Deportes"
+      ]
+    },
+    {
+      "id": "mitv_deportes_006_espn_hd",
+      "type": "tv",
+      "name": "ESPN HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_deportes_006_espn_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_deportes_006_espn_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_deportes_006_espn_hd.png",
+      "description": "ESPN HD • Señal en vivo (Deportes)",
+      "genres": [
+        "Deportes"
+      ]
+    },
+    {
+      "id": "mitv_deportes_007_espn_2_hd",
+      "type": "tv",
+      "name": "ESPN 2 HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_deportes_007_espn_2_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_deportes_007_espn_2_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_deportes_007_espn_2_hd.png",
+      "description": "ESPN 2 HD • Señal en vivo (Deportes)",
+      "genres": [
+        "Deportes"
+      ]
+    }
+  ]
+}

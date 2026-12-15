@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "En Vivo HD",
+      "title": "DSports 2 (En vivo)",
+      "url": "http://45.188.229.33:8000/play/a1ix/index.m3u8"
+    }
+  ]
+}

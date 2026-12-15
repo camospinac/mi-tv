@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "En Vivo HD",
+      "title": "ESPN 2 HD (En vivo)",
+      "url": "http://38.211.118.56:50002/play/a0fa/index.m3u8"
+    }
+  ]
+}

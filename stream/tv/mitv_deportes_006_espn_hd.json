@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "En Vivo HD",
+      "title": "ESPN HD (En vivo)",
+      "url": "http://181.78.211.244:8005/play/a08q/index.m3u8"
+    }
+  ]
+}

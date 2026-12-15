@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_deportes_001_win_sports_hd",
+    "type": "tv",
+    "name": "Win Sports HD",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_deportes_001_win_sports_hd.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_deportes_001_win_sports_hd.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_deportes_001_win_sports_hd.png",
+    "description": "Win Sports HD • Señal en vivo (Deportes)",
+    "genres": [
+      "Deportes"
+    ]
+  }
+}

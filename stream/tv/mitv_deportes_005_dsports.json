@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "En Vivo HD",
+      "title": "DSports+ (En vivo)",
+      "url": "http://38.252.208.34:40000/play/a0l7/index.m3u8"
+    }
+  ]
+}

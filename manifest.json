@@ -1,6 +1,6 @@
 {
   "id": "com.camospinac.mitv",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "name": "Mi TV",
   "description": "Canales en vivo organizados por sección (sin rate limits)",
   "logo": "https://camospinac.github.io/mi-tv/logo.png",
@@ -32,8 +32,8 @@
     },
     {
       "type": "tv",
-      "id": "winsports",
-      "name": "Win Sports",
+      "id": "deportes",
+      "name": "Deportes",
       "extra": [
         {
           "name": "genre",

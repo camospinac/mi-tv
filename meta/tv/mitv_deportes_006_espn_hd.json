@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "mitv_deportes_006_espn_hd",
+    "type": "tv",
+    "name": "ESPN HD",
+    "poster": "https://camospinac.github.io/mi-tv/posters/mitv_deportes_006_espn_hd.png",
+    "posterShape": "poster",
+    "logo": "https://camospinac.github.io/mi-tv/posters/mitv_deportes_006_espn_hd.png",
+    "background": "https://camospinac.github.io/mi-tv/posters/mitv_deportes_006_espn_hd.png",
+    "description": "ESPN HD • Señal en vivo (Deportes)",
+    "genres": [
+      "Deportes"
+    ]
+  }
+}

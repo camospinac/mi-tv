@@ -3,17 +3,26 @@
     {
       "name": "Opción 1 • Principal",
       "title": "HBO Family HD — Señal 1",
-      "url": "http://190.108.83.69:8000/play/a03x/index.m3u8"
+      "url": "http://190.108.83.69:8000/play/a03x/index.m3u8",
+      "behaviorHints": {
+        "isLive": true
+      }
     },
     {
       "name": "Opción 2 • Respaldo",
       "title": "HBO Family HD — Señal 2",
-      "url": "http://168.194.103.219:2550/play/a04v/index.m3u8"
+      "url": "http://168.194.103.219:2550/play/a04v/index.m3u8",
+      "behaviorHints": {
+        "isLive": true
+      }
     },
     {
       "name": "Opción 3 • Respaldo",
       "title": "HBO Family HD — Señal 3",
-      "url": "http://190.60.59.60:8000/play/a0tn/index.m3u8"
+      "url": "http://190.60.59.60:8000/play/a0tn/index.m3u8",
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

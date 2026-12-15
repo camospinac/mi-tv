@@ -3,7 +3,10 @@
     {
       "name": "En Vivo HD",
       "title": "Parranda Vallenata (En vivo)",
-      "url": "https://backupmaxmedia.hvmultiplay.com/hls/stream3/parrandavallenata.m3u8"
+      "url": "https://backupmaxmedia.hvmultiplay.com/hls/stream3/parrandavallenata.m3u8",
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

@@ -3,17 +3,26 @@
     {
       "name": "Opción 1 • Principal",
       "title": "Golden Premiere — Señal 1",
-      "url": "http://45.186.106.207:8000/play/a06v/index.m3u8"
+      "url": "http://45.186.106.207:8000/play/a06v/index.m3u8",
+      "behaviorHints": {
+        "isLive": true
+      }
     },
     {
       "name": "Opción 2 • Respaldo",
       "title": "Golden Premiere — Señal 2",
-      "url": "http://45.5.117.188:8000/play/a00l/index.m3u8"
+      "url": "http://45.5.117.188:8000/play/a00l/index.m3u8",
+      "behaviorHints": {
+        "isLive": true
+      }
     },
     {
       "name": "Opción 3 • Respaldo",
       "title": "Golden Premiere — Señal 3",
-      "url": "http://181.78.197.59:8000/play/a079/index.m3u8"
+      "url": "http://181.78.197.59:8000/play/a079/index.m3u8",
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

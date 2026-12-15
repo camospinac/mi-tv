@@ -3,17 +3,26 @@
     {
       "name": "Opción 1 • Principal",
       "title": "A3Cine HD — Señal 1",
-      "url": "http://45.166.93.156:9999/play/a00h/index.m3u8"
+      "url": "http://45.166.93.156:9999/play/a00h/index.m3u8",
+      "behaviorHints": {
+        "isLive": true
+      }
     },
     {
       "name": "Opción 2 • Respaldo",
       "title": "A3Cine HD — Señal 2",
-      "url": "http://45.5.117.57:8200/play/a0hq/index.m3u8"
+      "url": "http://45.5.117.57:8200/play/a0hq/index.m3u8",
+      "behaviorHints": {
+        "isLive": true
+      }
     },
     {
       "name": "Opción 3 • Respaldo",
       "title": "A3Cine HD — Señal 3",
-      "url": "http://45.166.93.156:9999/play/a0ju/index.m3u8"
+      "url": "http://45.166.93.156:9999/play/a0ju/index.m3u8",
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

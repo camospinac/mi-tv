@@ -3,17 +3,26 @@
     {
       "name": "Opción 1 • Principal",
       "title": "AMC HD — Señal 1",
-      "url": "http://181.224.255.210:8001/play/a0f7/index.m3u8?hls"
+      "url": "http://181.224.255.210:8001/play/a0f7/index.m3u8?hls",
+      "behaviorHints": {
+        "isLive": true
+      }
     },
     {
       "name": "Opción 2 • Respaldo",
       "title": "AMC HD — Señal 2",
-      "url": "http://152.231.29.139:8000/play/a0hb/index.m3u8"
+      "url": "http://152.231.29.139:8000/play/a0hb/index.m3u8",
+      "behaviorHints": {
+        "isLive": true
+      }
     },
     {
       "name": "Opción 3 • Respaldo",
       "title": "AMC HD — Señal 3",
-      "url": "http://186.148.182.83:8000/play/a0bn/index.m3u8"
+      "url": "http://186.148.182.83:8000/play/a0bn/index.m3u8",
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

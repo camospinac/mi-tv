@@ -3,7 +3,10 @@
     {
       "name": "En Vivo HD",
       "title": "FailArmy (En vivo)",
-      "url": "https://jmp2.uk/stvp-ESBA1400006NP"
+      "url": "https://jmp2.uk/stvp-ESBA1400006NP",
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

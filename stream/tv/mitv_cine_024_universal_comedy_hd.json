@@ -3,17 +3,26 @@
     {
       "name": "Opción 1 • Principal",
       "title": "Universal Comedy HD — Señal 1",
-      "url": "http://45.130.161.15:8000/play/a03j/index.m3u8"
+      "url": "http://45.130.161.15:8000/play/a03j/index.m3u8",
+      "behaviorHints": {
+        "isLive": true
+      }
     },
     {
       "name": "Opción 2 • Respaldo",
       "title": "Universal Comedy HD — Señal 2",
-      "url": "http://187.245.231.227:8000/play/a0ou/index.m3u8"
+      "url": "http://187.245.231.227:8000/play/a0ou/index.m3u8",
+      "behaviorHints": {
+        "isLive": true
+      }
     },
     {
       "name": "Opción 3 • Respaldo",
       "title": "Universal Comedy HD — Señal 3",
-      "url": "http://192.141.98.91:8000/play/a209/index.m3u8"
+      "url": "http://192.141.98.91:8000/play/a209/index.m3u8",
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

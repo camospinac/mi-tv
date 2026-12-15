@@ -3,17 +3,26 @@
     {
       "name": "Opción 1 • Principal",
       "title": "Cine Latino — Señal 1",
-      "url": "http://45.186.106.207:8000/play/a02i/index.m3u8"
+      "url": "http://45.186.106.207:8000/play/a02i/index.m3u8",
+      "behaviorHints": {
+        "isLive": true
+      }
     },
     {
       "name": "Opción 2 • Respaldo",
       "title": "Cine Latino — Señal 2",
-      "url": "http://45.228.234.62:8000/play/a06p/index.m3u8"
+      "url": "http://45.228.234.62:8000/play/a06p/index.m3u8",
+      "behaviorHints": {
+        "isLive": true
+      }
     },
     {
       "name": "Opción 3 • Respaldo",
       "title": "Cine Latino — Señal 3",
-      "url": "http://190.61.101.11:7050/play/a06a/index.m3u8?hls"
+      "url": "http://190.61.101.11:7050/play/a06a/index.m3u8?hls",
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

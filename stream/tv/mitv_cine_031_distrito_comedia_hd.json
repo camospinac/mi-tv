@@ -3,17 +3,26 @@
     {
       "name": "Opción 1 • Principal",
       "title": "Distrito Comedia HD — Señal 1",
-      "url": "http://190.60.48.150:8000/play/distrito-comedia/index.m3u8"
+      "url": "http://190.60.48.150:8000/play/distrito-comedia/index.m3u8",
+      "behaviorHints": {
+        "isLive": true
+      }
     },
     {
       "name": "Opción 2 • Respaldo",
       "title": "Distrito Comedia HD — Señal 2",
-      "url": "http://186.148.196.100:8000/play/a00c"
+      "url": "http://186.148.196.100:8000/play/a00c",
+      "behaviorHints": {
+        "isLive": true
+      }
     },
     {
       "name": "Opción 3 • Respaldo",
       "title": "Distrito Comedia HD — Señal 3",
-      "url": "http://205.235.6.29:8000/play/a0z5/index.m3u8?hls"
+      "url": "http://205.235.6.29:8000/play/a0z5/index.m3u8?hls",
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

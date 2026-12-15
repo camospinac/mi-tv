@@ -3,7 +3,10 @@
     {
       "name": "En Vivo HD",
       "title": "Señal Colombia (En vivo)",
-      "url": "https://streaming.rtvc.gov.co/TV_Senal_Colombia_live/smil:live.smil/playlist.m3u8"
+      "url": "https://streaming.rtvc.gov.co/TV_Senal_Colombia_live/smil:live.smil/playlist.m3u8",
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

@@ -3,7 +3,10 @@
     {
       "name": "En Vivo HD",
       "title": "Cine Western (En vivo)",
-      "url": "https://jmp2.uk/stvp-ES2300005G7"
+      "url": "https://jmp2.uk/stvp-ES2300005G7",
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

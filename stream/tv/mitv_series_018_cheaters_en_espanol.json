@@ -3,7 +3,10 @@
     {
       "name": "En Vivo HD",
       "title": "Cheaters en Español (En vivo)",
-      "url": "https://d.tubi1.apollo.adrise.io/live/cheaters-en-espanol-zwk8li.m3u8"
+      "url": "https://d.tubi1.apollo.adrise.io/live/cheaters-en-espanol-zwk8li.m3u8",
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

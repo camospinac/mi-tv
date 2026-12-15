@@ -1,19 +1,12 @@
 {
   "streams": [
     {
-      "name": "Opción 1 • Principal",
-      "title": "Caracol HD — Señal 1",
-      "url": "http://181.78.21.171:8000/play/a07x/index.m3u8"
-    },
-    {
-      "name": "Opción 2 • Respaldo 1080p",
-      "title": "Caracol TV 1080p — Señal 2",
-      "url": "http://38.211.118.56:50002/play/a0gq/index.m3u8"
-    },
-    {
-      "name": "Opción 3 • Respaldo",
-      "title": "Caracol HD — Señal 3",
-      "url": "http://181.79.87.130:8000/play/a07t/index.m3u8"
+      "name": "En Vivo HD",
+      "title": "Caracol HD (En vivo)",
+      "url": "http://181.225.190.242:8000/play/a00p",
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

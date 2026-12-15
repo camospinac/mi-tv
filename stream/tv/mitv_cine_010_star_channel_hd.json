@@ -3,17 +3,26 @@
     {
       "name": "Opción 1 • Principal",
       "title": "STAR Channel HD — Señal 1",
-      "url": "http://190.119.112.28:8000/play/a06p/index.m3u8"
+      "url": "http://190.119.112.28:8000/play/a06p/index.m3u8",
+      "behaviorHints": {
+        "isLive": true
+      }
     },
     {
       "name": "Opción 2 • Respaldo",
       "title": "STAR Channel HD — Señal 2",
-      "url": "http://186.148.196.67:8800/play/a0gx"
+      "url": "http://186.148.196.67:8800/play/a0gx",
+      "behaviorHints": {
+        "isLive": true
+      }
     },
     {
       "name": "Opción 3 • Respaldo",
       "title": "STAR Channel HD — Señal 3",
-      "url": "http://186.148.196.51:8000/play/a01x"
+      "url": "http://186.148.196.51:8000/play/a01x",
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

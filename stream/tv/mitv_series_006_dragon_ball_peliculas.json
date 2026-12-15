@@ -3,7 +3,10 @@
     {
       "name": "En Vivo HD",
       "title": "Dragon Ball Películas (En vivo)",
-      "url": "https://183.giatvcdn.com/ssh101/ssh101/gokupelis/playlist.m3u8"
+      "url": "https://183.giatvcdn.com/ssh101/ssh101/gokupelis/playlist.m3u8",
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

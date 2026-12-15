@@ -3,12 +3,18 @@
     {
       "name": "Opción 1 • Principal",
       "title": "AMC Series — Señal 1",
-      "url": "http://181.224.255.210:8001/play/a0qn/index.m3u8?hls"
+      "url": "http://181.224.255.210:8001/play/a0qn/index.m3u8?hls",
+      "behaviorHints": {
+        "isLive": true
+      }
     },
     {
       "name": "Opción 2 • Respaldo",
       "title": "AMC Series — Señal 2",
-      "url": "http://186.148.196.100:8000/play/a02u"
+      "url": "http://186.148.196.100:8000/play/a02u",
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

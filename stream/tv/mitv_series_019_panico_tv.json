@@ -3,17 +3,26 @@
     {
       "name": "Opción 1 • Principal",
       "title": "Pánico TV — Señal 1",
-      "url": "http://181.78.8.199:8000/play/a0bt/index.m3u8"
+      "url": "http://181.78.8.199:8000/play/a0bt/index.m3u8",
+      "behaviorHints": {
+        "isLive": true
+      }
     },
     {
       "name": "Opción 2 • Respaldo",
       "title": "Pánico TV — Señal 2",
-      "url": "http://181.78.78.66:8000/play/a0g1"
+      "url": "http://181.78.78.66:8000/play/a0g1",
+      "behaviorHints": {
+        "isLive": true
+      }
     },
     {
       "name": "Opción 3 • Respaldo",
       "title": "Pánico TV — Señal 3",
-      "url": "http://186.33.40.97:8789/play/39"
+      "url": "http://186.33.40.97:8789/play/39",
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

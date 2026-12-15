@@ -1,9 +1,14 @@
 {
   "streams": [
     {
-      "name": "En Vivo HD",
-      "title": "Caracol HD (En vivo)",
-      "url": "http://181.78.21.171:8000/play/a07x/index.m3u8"
+      "name": "Opción 1 • Principal",
+      "title": "Caracol HD — Señal 1",
+      "url": "http://181.225.190.242:8000/play/a00p"
+    },
+    {
+      "name": "Opción 2 • Respaldo",
+      "title": "Caracol HD — Señal 2",
+      "url": "http://181.79.87.130:8000/play/a07t/index.m3u8"
     }
   ]
 }

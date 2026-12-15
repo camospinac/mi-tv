@@ -1,0 +1,316 @@
+{
+  "metas": [
+    {
+      "id": "mitv_nacionales_001_caracol_hd",
+      "type": "tv",
+      "name": "Caracol HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_001_caracol_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_001_caracol_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_001_caracol_hd.png",
+      "description": "Caracol HD • Señal en vivo (Nacionales)",
+      "genres": [
+        "Nacionales"
+      ]
+    },
+    {
+      "id": "mitv_nacionales_002_rcn_hd",
+      "type": "tv",
+      "name": "RCN HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_002_rcn_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_002_rcn_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_002_rcn_hd.png",
+      "description": "RCN HD • Señal en vivo (Nacionales)",
+      "genres": [
+        "Nacionales"
+      ]
+    },
+    {
+      "id": "mitv_nacionales_003_citytv",
+      "type": "tv",
+      "name": "CityTV",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_003_citytv.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_003_citytv.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_003_citytv.png",
+      "description": "CityTV • Señal en vivo (Nacionales)",
+      "genres": [
+        "Nacionales"
+      ]
+    },
+    {
+      "id": "mitv_nacionales_004_caracol_2_hd",
+      "type": "tv",
+      "name": "Caracol 2 HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_004_caracol_2_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_004_caracol_2_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_004_caracol_2_hd.png",
+      "description": "Caracol 2 HD • Señal en vivo (Nacionales)",
+      "genres": [
+        "Nacionales"
+      ]
+    },
+    {
+      "id": "mitv_nacionales_005_rcn_2_hd",
+      "type": "tv",
+      "name": "RCN 2 HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_005_rcn_2_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_005_rcn_2_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_005_rcn_2_hd.png",
+      "description": "RCN 2 HD • Señal en vivo (Nacionales)",
+      "genres": [
+        "Nacionales"
+      ]
+    },
+    {
+      "id": "mitv_nacionales_006_senal_colombia",
+      "type": "tv",
+      "name": "Señal Colombia",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_006_senal_colombia.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_006_senal_colombia.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_006_senal_colombia.png",
+      "description": "Señal Colombia • Señal en vivo (Nacionales)",
+      "genres": [
+        "Nacionales"
+      ]
+    },
+    {
+      "id": "mitv_nacionales_007_canal_institucional",
+      "type": "tv",
+      "name": "Canal Institucional",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_007_canal_institucional.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_007_canal_institucional.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_007_canal_institucional.png",
+      "description": "Canal Institucional • Señal en vivo (Nacionales)",
+      "genres": [
+        "Nacionales"
+      ]
+    },
+    {
+      "id": "mitv_nacionales_008_canal_trece",
+      "type": "tv",
+      "name": "Canal Trece",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_008_canal_trece.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_008_canal_trece.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_008_canal_trece.png",
+      "description": "Canal Trece • Señal en vivo (Nacionales)",
+      "genres": [
+        "Nacionales"
+      ]
+    },
+    {
+      "id": "mitv_nacionales_009_red_hd",
+      "type": "tv",
+      "name": "Red+ HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_009_red_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_009_red_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_009_red_hd.png",
+      "description": "Red+ HD • Señal en vivo (Nacionales)",
+      "genres": [
+        "Nacionales"
+      ]
+    },
+    {
+      "id": "mitv_nacionales_010_rcn_nuestra_tele_hd",
+      "type": "tv",
+      "name": "RCN Nuestra Tele HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_010_rcn_nuestra_tele_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_010_rcn_nuestra_tele_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_010_rcn_nuestra_tele_hd.png",
+      "description": "RCN Nuestra Tele HD • Señal en vivo (Nacionales)",
+      "genres": [
+        "Nacionales"
+      ]
+    },
+    {
+      "id": "mitv_nacionales_011_rcn_mas_hd",
+      "type": "tv",
+      "name": "RCN Más HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_011_rcn_mas_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_011_rcn_mas_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_011_rcn_mas_hd.png",
+      "description": "RCN Más HD • Señal en vivo (Nacionales)",
+      "genres": [
+        "Nacionales"
+      ]
+    },
+    {
+      "id": "mitv_nacionales_012_blu_radio_hd",
+      "type": "tv",
+      "name": "Blu Radio HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_012_blu_radio_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_012_blu_radio_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_012_blu_radio_hd.png",
+      "description": "Blu Radio HD • Señal en vivo (Nacionales)",
+      "genres": [
+        "Nacionales"
+      ]
+    },
+    {
+      "id": "mitv_nacionales_013_teleantioquia_hd",
+      "type": "tv",
+      "name": "Teleantioquia HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_013_teleantioquia_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_013_teleantioquia_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_013_teleantioquia_hd.png",
+      "description": "Teleantioquia HD • Señal en vivo (Nacionales)",
+      "genres": [
+        "Nacionales"
+      ]
+    },
+    {
+      "id": "mitv_nacionales_014_telecaribe_hd",
+      "type": "tv",
+      "name": "Telecaribe HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_014_telecaribe_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_014_telecaribe_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_014_telecaribe_hd.png",
+      "description": "Telecaribe HD • Señal en vivo (Nacionales)",
+      "genres": [
+        "Nacionales"
+      ]
+    },
+    {
+      "id": "mitv_nacionales_015_telepacifico_hd",
+      "type": "tv",
+      "name": "Telepacífico HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_015_telepacifico_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_015_telepacifico_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_015_telepacifico_hd.png",
+      "description": "Telepacífico HD • Señal en vivo (Nacionales)",
+      "genres": [
+        "Nacionales"
+      ]
+    },
+    {
+      "id": "mitv_nacionales_016_telemedellin_hd",
+      "type": "tv",
+      "name": "Telemedellín HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_016_telemedellin_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_016_telemedellin_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_016_telemedellin_hd.png",
+      "description": "Telemedellín HD • Señal en vivo (Nacionales)",
+      "genres": [
+        "Nacionales"
+      ]
+    },
+    {
+      "id": "mitv_nacionales_017_telecafe",
+      "type": "tv",
+      "name": "Telecafé",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_017_telecafe.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_017_telecafe.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_017_telecafe.png",
+      "description": "Telecafé • Señal en vivo (Nacionales)",
+      "genres": [
+        "Nacionales"
+      ]
+    },
+    {
+      "id": "mitv_nacionales_018_telecaribe_plus_hd",
+      "type": "tv",
+      "name": "Telecaribe Plus HD",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_018_telecaribe_plus_hd.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_018_telecaribe_plus_hd.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_018_telecaribe_plus_hd.png",
+      "description": "Telecaribe Plus HD • Señal en vivo (Nacionales)",
+      "genres": [
+        "Nacionales"
+      ]
+    },
+    {
+      "id": "mitv_nacionales_019_teleislas",
+      "type": "tv",
+      "name": "Teleislas",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_019_teleislas.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_019_teleislas.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_019_teleislas.png",
+      "description": "Teleislas • Señal en vivo (Nacionales)",
+      "genres": [
+        "Nacionales"
+      ]
+    },
+    {
+      "id": "mitv_nacionales_020_hogar_tv",
+      "type": "tv",
+      "name": "Hogar TV",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_020_hogar_tv.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_020_hogar_tv.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_020_hogar_tv.png",
+      "description": "Hogar TV • Señal en vivo (Nacionales)",
+      "genres": [
+        "Nacionales"
+      ]
+    },
+    {
+      "id": "mitv_nacionales_021_la_kalle",
+      "type": "tv",
+      "name": "La Kalle",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_021_la_kalle.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_021_la_kalle.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_021_la_kalle.png",
+      "description": "La Kalle • Señal en vivo (Nacionales)",
+      "genres": [
+        "Nacionales"
+      ]
+    },
+    {
+      "id": "mitv_nacionales_022_parranda_vallenata",
+      "type": "tv",
+      "name": "Parranda Vallenata",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_022_parranda_vallenata.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_022_parranda_vallenata.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_022_parranda_vallenata.png",
+      "description": "Parranda Vallenata • Señal en vivo (Nacionales)",
+      "genres": [
+        "Nacionales"
+      ]
+    },
+    {
+      "id": "mitv_nacionales_023_supermusica_tv",
+      "type": "tv",
+      "name": "SuperMúsica TV",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_023_supermusica_tv.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_023_supermusica_tv.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_023_supermusica_tv.png",
+      "description": "SuperMúsica TV • Señal en vivo (Nacionales)",
+      "genres": [
+        "Nacionales"
+      ]
+    },
+    {
+      "id": "mitv_nacionales_024_masmusica_fm",
+      "type": "tv",
+      "name": "MasMusica FM",
+      "poster": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_024_masmusica_fm.png",
+      "posterShape": "poster",
+      "logo": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_024_masmusica_fm.png",
+      "background": "https://camospinac.github.io/mi-tv/posters/mitv_nacionales_024_masmusica_fm.png",
+      "description": "MasMusica FM • Señal en vivo (Nacionales)",
+      "genres": [
+        "Nacionales"
+      ]
+    }
+  ]
+}
